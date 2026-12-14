@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Runtime drafts & downloaded media (keep directory via .gitkeep)
+data/drafts/*
+!data/drafts/.gitkeep
+
+# Environment & temporary files
+.env
+.env.*
+*.log
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini

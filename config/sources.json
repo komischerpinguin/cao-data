@@ -1,0 +1,66 @@
+{
+  "groups": [
+    {
+      "id": "3628283893983270",
+      "name": "CHÓ XẤU VIỆT NAM",
+      "url": "https://www.facebook.com/groups/3628283893983270",
+      "min_reactions": 200,
+      "enabled": true
+    }
+  ],
+  "target_page": {
+    "id": "61597297824260",
+    "name": "Hội Chó Xấu Việt Nam",
+    "url": "https://www.facebook.com/profile.php?id=61597297824260",
+    "business_suite_asset_id": "1464207563449635",
+    "business_suite_composer_url": "https://business.facebook.com/latest/composer?asset_id=1464207563449635"
+  },
+  "reaction_tiers": [
+    {
+      "name": "tier_1_5000_plus",
+      "label": ">= 5.000",
+      "min": 5000,
+      "max": null
+    },
+    {
+      "name": "tier_2_1000_to_5000",
+      "label": "1.000 - 4.999",
+      "min": 1000,
+      "max": 4999
+    },
+    {
+      "name": "tier_3_200_to_1000",
+      "label": "200 - 999",
+      "min": 200,
+      "max": 999
+    }
+  ],
+  "credit_template": "Nguồn: {author}",
+  "anonymous_author_label": "Thành viên ẩn danh",
+  "schedule": {
+    "timezone": "Asia/Ho_Chi_Minh",
+    "daily_slots": [
+      "08:00",
+      "12:00",
+      "19:30"
+    ],
+    "min_gap_minutes": 180,
+    "min_lead_minutes": 30
+  },
+  "limits": {
+    "max_posts_per_run": 5,
+    "max_scroll_steps": 25
+  },
+  "exclude_keywords": [
+    "cấm reup",
+    "không reup",
+    "ko reup",
+    "không mang đi",
+    "do not repost",
+    "no repost"
+  ],
+  "image_processing": {
+    "crop_scale": 0.9,
+    "flip_horizontal": true
+  }
+}
