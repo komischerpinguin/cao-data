@@ -19,6 +19,7 @@ Dự án đóng gói quy tắc vận hành (`AGENTS.md`), skill Antigravity (`fb
 .
 ├── AGENTS.md                                      # Quy chuẩn lọc bài, caption, ảnh và an toàn tài khoản
 ├── README.md                                      # Tài liệu hướng dẫn dự án
+├── install.bat                                    # Trình cài đặt nhanh môi trường trên Windows
 ├── requirements.txt                               # Thư viện Python cần thiết
 ├── .gitignore                                     # Loại trừ cache Python và tệp media nháp nặng
 ├── config/
@@ -40,6 +41,9 @@ Dự án đóng gói quy tắc vận hành (`AGENTS.md`), skill Antigravity (`fb
 ## Cài đặt môi trường
 
 Yêu cầu **Python 3.10+**:
+
+- **Cách 1 (Khuyên dùng - Windows):** Nhấp đúp vào tệp `install.bat` (hoặc chạy `install.bat` trong terminal) để tự động kiểm tra Python, cài đặt thư viện từ `requirements.txt`, khởi tạo thư mục/tệp dữ liệu cần thiết và xác minh `fb_workflow.py`.
+- **Cách 2 (Thủ công):**
 
 ```bash
 python -m pip install -r requirements.txt
